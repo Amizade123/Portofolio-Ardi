@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "title": "Sistem Informasi Showroom Mobil",
+    "role": "Web Developer",
+    "description": "Merancang dan mengembangkan sistem informasi showroom mobil berbasis web. Fitur meliputi pencarian mobil, detail spesifikasi, dan pemesanan.",
+    "imageUrl": "/images/projects/showroom.png",
+    "githubUrl": "#",
+    "demoUrl": "#",
+    "tags": ["HTML", "CSS", "JavaScript", "SQL"],
+    "gallery": [
+      "/images/showroom/dashboard.png",
+      "/images/showroom/catalog.png",
+      "/images/showroom/booking.png"
+    ],
+    "highlight": "Sistem pencarian multi-filter yang memungkinkan pengguna menemukan mobil berdasarkan merek, tahun, harga, dan tipe secara real-time."
+  },
+  {
+    "id": 2,
+    "title": "SIAP MAS",
+    "role": "UI/UX Designer",
+    "description": "Sistem Informasi Administrasi Pelayanan Masyarakat berbasis website. Mendesain antarmuka, membuat ERD, Use Case, dan prototipe.",
+    "imageUrl": "/images/projects/siapmas.png",
+    "githubUrl": "#",
+    "demoUrl": "#",
+    "tags": ["Figma", "UI/UX Design"]
+  },
+  {
+    "id": 3,
+    "title": "DesTa (Destinasi Wisata)",
+    "role": "UI/UX Designer",
+    "description": "Perancangan sistem informasi berbasis prototype untuk pemesanan jasa trip domestik di Indonesia.",
+    "imageUrl": "/images/projects/desta.png",
+    "githubUrl": "#",
+    "demoUrl": "#",
+    "tags": ["Figma", "Prototyping"]
+  },
+  {
+    "id": 4,
+    "title": "Peduli Diri",
+    "role": "Frontend & UI/UX",
+    "description": "Aplikasi web pelacakan kesehatan dan riwayat perjalanan. Membuat wireframe, prototype responsif, dan modul input data kesehatan.",
+    "imageUrl": "/images/projects/pedulidiri.png",
+    "githubUrl": "#",
+    "demoUrl": "#",
+    "tags": ["HTML", "CSS", "Responsive Design"]
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Sertifikasi Web Development",
+    "issuer": "Dicoding Indonesia",
+    "date": "2024",
+    "imageUrl": "/images/certificates/webdev.png"
+  },
+  {
+    "id": 2,
+    "title": "Pelatihan UI/UX Prototyping",
+    "issuer": "Coursera (Google UX Design)",
+    "date": "2024",
+    "imageUrl": "/images/certificates/uiux.png"
+  },
+  {
+    "id": 3,
+    "title": "Seminar Data Analysis",
+    "issuer": "Universitas Bina Sarana Informatika",
+    "date": "2023",
+    "imageUrl": "/images/certificates/data.png"
+  }
+]
