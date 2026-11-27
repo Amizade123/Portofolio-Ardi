@@ -17,16 +17,16 @@ export const cv = {
     linkedin: 'https://www.linkedin.com/in/ardi-pratama-401641377',
     github: 'https://github.com/Amizade123',
     instagram: 'https://www.instagram.com/ardipratama28_',
-    cvPdf: '/Cv/Ardi_Pratama_CV.pdf',
+    cvPdf: '/Cv/ArdiPratama_Cv_ID.pdf',
   },
 
   ringkasan:
-    'Lulusan baru Sistem Informasi (IPK 3,86/4,00, UBSI, 2026) dengan pengalaman pada tujuh proyek akademik dan bootcamp di bidang UI/UX, frontend, dan analisis data. Menguasai Figma, HTML/CSS/JavaScript, serta pengalaman membangun dashboard Power BI dan model decision tree di RapidMiner. Bersertifikat BNSP dan ERP, terbiasa berkolaborasi lintas tim untuk menghasilkan sistem web yang responsif. Mencari kesempatan entry-level atau magang di bidang frontend development atau UI/UX design.',
+    'Lulusan baru Sistem Informasi (IPK 3,86/4,00, UBSI, 2026) dengan pengalaman pada tujuh proyek akademik dan bootcamp di bidang UI/UX, frontend, dan analisis data. Menguasai Figma, HTML/CSS/JavaScript, serta pengalaman membangun dashboard Power BI dan model decision tree di RapidMiner. Bersertifikat BNSP (Analis Program) dan ERP, terbiasa berkolaborasi lintas tim untuk menghasilkan sistem web yang responsif. Mencari kesempatan entry-level atau magang di bidang frontend development atau UI/UX design.',
 
   statistik: [
     { nilai: '3,86/4,00', label: 'IPK' },
     { nilai: '7', label: 'Proyek akademik & bootcamp' },
-    { nilai: '3', label: 'Sertifikasi' },
+    { nilai: '11', label: 'Sertifikasi' },
   ],
 
   pendidikan: [
@@ -190,17 +190,16 @@ export const cv = {
     {
       id: 'bnsp',
       utama: true,
-      nama: 'Sertifikasi Profesi BNSP — Analyst',
-      penerbit: 'BNSP (Badan Nasional Sertifikasi Profesi)',
-      // TODO(user): di CV, nama skema "Analyst" masih bertanda "perlu dikonfirmasi".
-      // Jangan ubah teks ini sampai Ardi mengonfirmasi nama skema yang benar.
+      nama: 'Sertifikat Kompetensi BNSP — Analis Program (Program Analyst)',
+      penerbit: 'LSP Universitas Bina Sarana Informatika',
+      detail: 'Berlaku 3 tahun · 10 unit kompetensi',
       gambar: [],
     },
     {
       id: 'toefl',
       utama: true,
-      nama: 'TOEFL — Test of English as a Foreign Language',
-      penerbit: 'Sertifikat kemampuan Bahasa Inggris',
+      nama: 'TOEFL Prediction Test',
+      penerbit: 'Lembaga Bahasa UBSI',
       gambar: [],
     },
   ],

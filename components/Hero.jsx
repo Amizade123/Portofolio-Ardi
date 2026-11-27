@@ -1,10 +1,16 @@
 import Link from 'next/link'
 import { Download, MapPin } from 'lucide-react'
 import { cv } from '@/data/cv'
+import { getCertificateCount } from '@/lib/certificates'
 import ScrollReveal from './ScrollReveal'
 import ProfilePhoto from './ProfilePhoto'
 
-export default function Hero() {
+export default async function Hero() {
+  const certificateCount = await getCertificateCount()
+  const statistik = cv.statistik.map((stat) =>
+    stat.label === 'Sertifikasi' ? { ...stat, nilai: String(certificateCount) } : stat,
+  )
+
   return (
     <section id="home" className="mx-auto flex min-h-[calc(100vh-4rem)] max-w-5xl items-center px-6 py-16">
       <ScrollReveal className="w-full">
@@ -40,7 +46,7 @@ export default function Hero() {
             </p>
 
             <div className="mt-8 grid max-w-lg grid-cols-3 gap-3">
-              {cv.statistik.map((stat) => (
+              {statistik.map((stat) => (
                 <div
                   key={stat.label}
                   className="rounded-xl border border-zinc-200 bg-zinc-50 p-3 text-center transition-colors dark:border-zinc-800 dark:bg-zinc-900"

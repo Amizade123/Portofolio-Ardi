@@ -12,6 +12,7 @@ import {
   Wrench,
 } from 'lucide-react'
 import { cv } from '@/data/cv'
+import { getCertificateCount } from '@/lib/certificates'
 import ProfilePhoto from '@/components/ProfilePhoto'
 import ScrollReveal from '@/components/ScrollReveal'
 
@@ -24,7 +25,12 @@ const groupIcons = {
   'Soft Skills': Users,
 }
 
-export default function AboutPage() {
+export default async function AboutPage() {
+  const certificateCount = await getCertificateCount()
+  const statistik = cv.statistik.map((stat) =>
+    stat.label === 'Sertifikasi' ? { ...stat, nilai: String(certificateCount) } : stat,
+  )
+
   return (
     <div className="mx-auto max-w-5xl px-6 py-20">
       <ScrollReveal>
@@ -63,7 +69,7 @@ export default function AboutPage() {
 
       <ScrollReveal>
         <div className="mt-16 grid gap-4 sm:grid-cols-3">
-          {cv.statistik.map((stat) => (
+          {statistik.map((stat) => (
             <div
               key={stat.label}
               className="rounded-xl border border-zinc-200 bg-zinc-50 p-5 text-center transition-colors dark:border-zinc-800 dark:bg-zinc-900"

@@ -1,25 +1,8 @@
-import { promises as fs } from 'fs'
-import path from 'path'
 import { cv } from '@/data/cv'
+import { getCertificateImages } from '@/lib/certificates'
 import ScrollReveal from './ScrollReveal'
 import CertificateCard from './CertificateCard'
 import CertificateCarousel from './CertificateCarousel'
-
-const imageExtensions = /\.(png|jpe?g|webp|avif|gif)$/i
-
-async function getCertificateImages(folder) {
-  try {
-    const directory = path.join(process.cwd(), 'public', 'images', 'certificates', folder)
-    const files = await fs.readdir(directory)
-
-    return files
-      .filter((file) => imageExtensions.test(file))
-      .sort((a, b) => a.localeCompare(b))
-      .map((file) => `/images/certificates/${folder}/${file}`)
-  } catch {
-    return []
-  }
-}
 
 export default async function CertificatesSection() {
   const [certificates, supportingImages] = await Promise.all([
